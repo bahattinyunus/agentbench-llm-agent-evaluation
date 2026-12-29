@@ -1,8 +1,5 @@
 # AgentBench
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![](./assets/cover.jpg)
 
 <p align="center">
